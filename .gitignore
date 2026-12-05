@@ -1,0 +1,19 @@
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# MATLAB temporary files
+*.asv
+*.m~
+slprj/
+codegen/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
